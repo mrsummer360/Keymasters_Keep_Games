@@ -155,17 +155,17 @@ class TwoPointMuseumGame(Game):
             GameObjectiveTemplate(    
                 label="Play in Sandbox Mode on Creative Difficulty",
                 data={}, 
-                weight=4
+                weight=7
             ),
             GameObjectiveTemplate(
                 label="Play in Sandbox Mode on Career Difficulty",
                 data={},
-                weight=4
+                weight=7
             ),
             GameObjectiveTemplate(    
                 label="Play in Sandbox Mode on Hardcore Difficulty",
                 data={},
-                weight=4
+                weight=7
             ),
             GameObjectiveTemplate(    
                 label="Custom HC Sandbox: GOAL, THIEVES, LOTS, CASH $, KUDOSH K, DONATIONS %, SALARIES %, MIN_GRANT $, MAX_GRANT $, CURATOR, UNLOCK_K, UNLOCK_ENLIGHTENMENT, UNLOCK_WORKSHOP, UNLOCK_FUNFAIR, UNLOCK_POI, SURVEY_LEVEL",
@@ -968,7 +968,7 @@ class TwoPointMuseumGame(Game):
     @staticmethod
     def subthemes_no_dlc() -> List[str]:
         return [
-            "Man-Eating Plants", "Edible Plants", "Mountainous Plants", "Tropical Plants", "Foreign Flora", "Interactive Display (Botany)", "Temperate Fish", "Tropical Fish", "Coldwater Fish", "Sea Monsters", "Wetlantean Artefacts", "Wetlantean Ruins", "Interactive Displays (Marine Life)", "Cursed Objects", "Ghost Dusting Equipment", "Famous Possessions", "Famous Spirits", "Famous Spirits", "Industrial Age Spirits", "Natural Spirits", "Dark Age Spirits", "Sunken Spirits", "Interactive Displays (Supernatural)", "Classic Contraptions", "Custom Contraptions", "Interactive Displays (General)", "Interactive Displays (Science)", "Reward Exhibit", "Astral Anomalies", "Cheese-Moonger Artefacts", "Frogborne Artefacts", "Space Gibbon Artefacts", "Space Junk", "Interactive Displays (Space)", "Dinosaur Bones", "Fossils", "Frozen Finds", "Ancient Inventions", "Preserved History", "Prehistoric Mysteries", "Interactive Displays (Prehistory)"
+            "Man-Eating Plants", "Edible Plants", "Mountainous Plants", "Tropical Plants", "Foreign Flora", "Interactive Display (Botany)", "Temperate Fish", "Tropical Fish", "Coldwater Fish", "Sea Monsters", "Wetlantean Artefacts", "Wetlantean Ruins", "Interactive Displays (Marine Life)", "Cursed Objects", "Ghost Dusting Equipment", "Famous Possessions", "Famous Spirits", "Famous Spirits", "Industrial Age Spirits", "Natural Spirits", "Dark Age Spirits", "Sunken Spirits", "Interactive Displays (Supernatural)", "Classic Contraptions", "Custom Contraptions", "Interactive Displays (General)", "Reward Exhibit", "Astral Anomalies", "Cheese-Moonger Artefacts", "Frogborne Artefacts", "Space Gibbon Artefacts", "Space Junk", "Interactive Displays (Space)", "Dinosaur Bones", "Fossils", "Frozen Finds", "Ancient Inventions", "Preserved History", "Prehistoric Mysteries", "Interactive Displays (Prehistory)"
         ]
     @staticmethod
     def subthemes_digiverse() -> List[str]:
