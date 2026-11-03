@@ -360,16 +360,7 @@ class TwoPointMuseumGame(Game):
                             is_time_consuming=False,
                             is_difficult=False,
                             weight=6,
-            ),
-            GameObjectiveTemplate(
-                            label="Get STICKERS feature stickers",
-                            data={
-                                "STICKERS": (self.number_stickers_features, 1)
-                            },
-                            is_time_consuming=False,
-                            is_difficult=False,
-                            weight=6,
-            ),            
+            ),           
             GameObjectiveTemplate(
                             label="Get STICKERS golden feature stickers",
                             data={
