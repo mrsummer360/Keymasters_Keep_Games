@@ -83,7 +83,7 @@ class TwoPointMuseumGame(Game):
                     weight=4
                 ),
                 GameObjectiveTemplate(    
-                    label="Custom HC Sandbox CONSTRAINT: GOAL, THIEVES, LOTS, CASH $, KUDOSH K, DONATIONS %, SALARIES %, MIN_GRANT $, MAX_GRANT $, CURATOR, UNLOCK_K, UNLOCK_ENLIGHTENMENT, UNLOCK_WORKSHOP, UNLOCK_POI, SURVEY_LEVEL",
+                    label="Custom HC Sandbox CONSTRAINT: GOAL, THIEVES, LOTS, CASH $, KUDOSH K, DONATIONS %, SALARIES %, MIN_GRANT $, MAX_GRANT $, CURATOR, UNLOCK_K, UNLOCK_ENLIGHTENMENT, UNLOCK_WORKSHOP, UNLOCK_FUNFAIR, UNLOCK_POI, SURVEY_LEVEL",
                     data={
                         "CONSTRAINT": (self.loan_constraints, 1),
                         "GOAL": (self.sandbox_goal, 1),
@@ -99,13 +99,14 @@ class TwoPointMuseumGame(Game):
                         "UNLOCK_K": (self.unlock_kudosh_items, 1),
                         "UNLOCK_ENLIGHTENMENT": (self.unlock_enlightenment_items, 1),
                         "UNLOCK_WORKSHOP": (self.unlock_workshop_contraptions, 1),
+                        "UNLOCK_FUNFAIR": (self.unlock_funfair_blueprints, 1),
                         "UNLOCK_POI": (self.unlock_all_pois, 1),
                         "SURVEY_LEVEL": (self.start_max_survey_level, 1),
                     },
                     weight=1
                 ),
                 GameObjectiveTemplate(    
-                    label="Custom Creative Sandbox CONSTRAINT: GOAL, THIEVES, LOTS, CASH $, KUDOSH K, DONATIONS %, SALARIES %, MIN_GRANT $, MAX_GRANT $, CURATOR, UNLOCK_K, UNLOCK_ENLIGHTENMENT, UNLOCK_WORKSHOP, UNLOCK_POI, SURVEY_LEVEL",
+                    label="Custom Creative Sandbox CONSTRAINT: GOAL, THIEVES, LOTS, CASH $, KUDOSH K, DONATIONS %, SALARIES %, MIN_GRANT $, MAX_GRANT $, CURATOR, UNLOCK_K, UNLOCK_ENLIGHTENMENT, UNLOCK_WORKSHOP, UNLOCK_FUNFAIR, UNLOCK_POI, SURVEY_LEVEL",
                     data={
                         "CONSTRAINT": (self.loan_constraints, 1),
                         "GOAL": (self.sandbox_goal, 1),
@@ -121,13 +122,14 @@ class TwoPointMuseumGame(Game):
                         "UNLOCK_K": (self.unlock_kudosh_items, 1),
                         "UNLOCK_ENLIGHTENMENT": (self.unlock_enlightenment_items, 1),
                         "UNLOCK_WORKSHOP": (self.unlock_workshop_contraptions, 1),
+                        "UNLOCK_FUNFAIR": (self.unlock_funfair_blueprints, 1),
                         "UNLOCK_POI": (self.unlock_all_pois, 1),
                         "SURVEY_LEVEL": (self.start_max_survey_level, 1),
                     },
                     weight=1
                 ),
                 GameObjectiveTemplate(    
-                    label="Custom Career Sandbox CONSTRAINT: GOAL, THIEVES, LOTS, CASH $, KUDOSH K, DONATIONS %, SALARIES %, MIN_GRANT $, MAX_GRANT $, CURATOR, UNLOCK_K, UNLOCK_ENLIGHTENMENT, UNLOCK_WORKSHOP, UNLOCK_POI, SURVEY_LEVEL",
+                    label="Custom Career Sandbox CONSTRAINT: GOAL, THIEVES, LOTS, CASH $, KUDOSH K, DONATIONS %, SALARIES %, MIN_GRANT $, MAX_GRANT $, CURATOR, UNLOCK_K, UNLOCK_ENLIGHTENMENT, UNLOCK_WORKSHOP, UNLOCK_FUNFAIR, UNLOCK_POI, SURVEY_LEVEL",
                     data={
                         "CONSTRAINT": (self.loan_constraints, 1),
                         "GOAL": (self.sandbox_goal, 1),
@@ -143,6 +145,7 @@ class TwoPointMuseumGame(Game):
                         "UNLOCK_K": (self.unlock_kudosh_items, 1),
                         "UNLOCK_ENLIGHTENMENT": (self.unlock_enlightenment_items, 1),
                         "UNLOCK_WORKSHOP": (self.unlock_workshop_contraptions, 1),
+                        "UNLOCK_FUNFAIR": (self.unlock_funfair_blueprints, 1),
                         "UNLOCK_POI": (self.unlock_all_pois, 1),
                         "SURVEY_LEVEL": (self.start_max_survey_level, 1),
                     },
@@ -155,17 +158,17 @@ class TwoPointMuseumGame(Game):
             GameObjectiveTemplate(    
                 label="Play in Sandbox Mode on Creative Difficulty",
                 data={}, 
-                weight=7
+                weight=4
             ),
             GameObjectiveTemplate(
                 label="Play in Sandbox Mode on Career Difficulty",
                 data={},
-                weight=7
+                weight=4
             ),
             GameObjectiveTemplate(    
                 label="Play in Sandbox Mode on Hardcore Difficulty",
                 data={},
-                weight=7
+                weight=4
             ),
             GameObjectiveTemplate(    
                 label="Custom HC Sandbox: GOAL, THIEVES, LOTS, CASH $, KUDOSH K, DONATIONS %, SALARIES %, MIN_GRANT $, MAX_GRANT $, CURATOR, UNLOCK_K, UNLOCK_ENLIGHTENMENT, UNLOCK_WORKSHOP, UNLOCK_FUNFAIR, UNLOCK_POI, SURVEY_LEVEL",
