@@ -1,2 +1,5 @@
 __pycache__/YouTube.cpython-313.pyc
 __pycache__/twopointmuseum.cpython-313.pyc
+tools/__pycache__/yarg_extractor.cpython-313.pyc
+tools/output/setlists.txt
+tools/output/songs.txt
