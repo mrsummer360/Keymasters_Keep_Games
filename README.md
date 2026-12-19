@@ -34,6 +34,28 @@ Enable the Xtreme Legends option only if you have access to the expansion. Compl
 3. Unique Items
     - Obtain UNIQUE (base game or Xtreme Legends)
 
+### Death Stranding
+__Version:__ 1.0
+
+__Download:__ [LINK](https://github.com/mrsummer360/Keymasters_Keep_Games/blob/main/deathstranding.py)
+
+__Description:__
+Death Stranding is an open-world action game about reconnecting isolated settlements and facilities across a fractured United States by completing deliveries and building shared infrastructure. Players balance cargo, terrain, weather, and enemy encounters while restoring the Chiral Network and developing useful structures throughout the world.
+
+__KMK Implementation:__
+The implementation generates objectives focused on deliveries, structures, Highway repair, and replayable combat nightmares. Base-game structures and war-era nightmares are always available, while Director’s Cut content can be enabled to add Cargo Catapult, Jump Ramp, and Chiral Bridge constructions as well as BT and Higgs nightmare battles. Since I don't own the Director's Cut myself and could only find that it adds "Five new replayable Nightmare Battles from the Port Knot one to the Final one" I couldn't use accurate names for the Nightmare Battle Replays. Feel free to dm me the actual names so I can fix them. 
+
+#### Objectives
+1. Deliveries
+   - Complete a delivery to DESTINATION
+2. Construction
+   - Build CONSTRUCTION
+   - Build and fully upgrade CONSTRUCTION
+   - Build or repair a Highway section
+3. Nightmares
+   - Replay the Nightmare NIGHTMARE
+   - Replay the NIGHTMARE (Director’s Cut)
+
 ### No Man's Sky
 __Version:__ 1.0  
 
