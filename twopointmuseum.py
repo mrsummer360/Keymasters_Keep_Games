@@ -957,7 +957,7 @@ class TwoPointMuseumGame(Game):
     @staticmethod
     def digiverse_list() -> List[str]:
         return [
-            "Meat Wizard", "Dredge", "Vampire Survivors", "Revenge of the savage Planet", "Angry Birds", "Dave The Diver", "Cult of the Lamb"
+            "Meat Wizard", "Dredge", "Vampire Survivors", "Revenge of the savage Planet", "Angry Birds", "Dave The Diver", "Cult of the Lamb", "Strange Horticulture", "Strange Antiquities", "Tavern Keeper"
         ]
     @staticmethod
     def subthemes_no_dlc() -> List[str]:
