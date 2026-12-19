@@ -789,7 +789,7 @@ class TwoPointMuseumGame(Game):
     def number_poi_known_universe(self) -> range:
         return range(1, 17, 1)    
     def number_poi_digiverse(self) -> range:
-        return range(1, 25, 1)    
+        return range(1, 28, 1)    
     def number_poi_scorched_earth(self) -> range:
         return range(1, 30, 1)    
     def number_poi_farflung_isles(self) -> range:
