@@ -198,9 +198,12 @@ The Optional Challenges are currently revolving around playing in Sandbox mode, 
  - Use a specific Sandbox mode Custom setting (includes all of the settings above)
 
 ### Two Point Hospital
-__Version:__ 1.0
+__Version:__ 1.4
 
 __Download:__ [LINK](https://github.com/mrsummer360/Keymasters_Keep_Games/blob/main/twopointhospital.py)
+
+__Update History:__
+1.4: Added new Digiverse POIs from version 13.0
 
 __Description:__
 Two Point Hospital is a management simulation game about building, expanding, and running a successful hospital. Players must design facilities, hire and train staff, cure a wide variety of illnesses, manage finances, and balance patient care with reputation and prestige. The base game is supported by several DLC packs that add new hospital maps, rooms, skills, and unique gameplay content. The game is often played in a Sandbox-style setup, where the player can tune many systems such as starting money, cash flow, disasters, epidemics, and hospital difficulty.
@@ -279,6 +282,35 @@ If all enlightenment items are unlocked, use Max + Required Enlightenment (for e
    - Create ARTWORK of QUALITY quality
     - Create ARTWORK made out of MATERIAL of QUALITY quality
 
+
+
+### YARG
+__Version:__ 1.0
+
+__Download:__ [LINK](https://github.com/mrsummer360/Keymasters_Keep_Games/blob/main/YARG.py)
+
+__Description:__
+YARG (Yet Another Rhythm Game) is a rhythm game that lets players perform songs across supported instruments and setlists. The Keymaster's Keep implementation generates flexible music objectives using configurable song and setlist pools. While the implementation was made with YARG in mind, it should also work with other rythm games like Rock Band 4, due to its' open nature. An extraction script for YARG was included, that can be pointed to the YARG setlists, as well as folders containing Clone Hero export folders, to create a file that can be used with the implementation. 
+
+__KMK Implementation:__
+This implementation selects songs and setlists from a built-in configurable list or from text files. It can also generate show-length objectives within a configurable minimum and maximum number of songs. When file-based lists are enabled, the implementation reads one song or setlist per non-empty line from the selected files.
+
+#### Objectives
+1. Song
+   - Play SONG
+2. Setlist
+   - Play a song from SETLIST
+3. Show
+   - Play a show with NUMSONGS songs
+
+#### Configuration Highlights
+- Songs to include
+- Setlists to include
+- Songlist file
+- Setlist file
+- Use songlist and setlist files
+- Minimum length of a show in songs
+- Maximum length of a show in songs
 
 
 ### YouTube
