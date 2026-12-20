@@ -51,6 +51,77 @@ class DeathStrandingGame(Game):
                 weight=10,
             ),
             GameObjectiveTemplate(
+                label="Complete a premium delivery to DESTINATION",
+                data={
+                    "DESTINATION": (self.delivery_targets, 1),
+                },
+                is_time_consuming=False,
+                is_difficult=False,
+                weight=10,
+            ),
+            GameObjectiveTemplate(
+                label="Complete a TYPE",
+                data={
+                    "TYPE": (self.order_types, 1),
+                },
+                is_time_consuming=False,
+                is_difficult=False,
+                weight=10,
+            ),
+            GameObjectiveTemplate(
+                label="Complete a premium TYPE",
+                data={
+                    "TYPE": (self.order_types, 1),
+                },
+                is_time_consuming=False,
+                is_difficult=False,
+                weight=10,
+            ),
+            GameObjectiveTemplate(
+                label="Complete a delivery to DESTINATION with an S Rank",
+                data={
+                    "DESTINATION": (self.delivery_targets, 1),
+                },
+                is_time_consuming=False,
+                is_difficult=False,
+                weight=5,
+            ),
+            GameObjectiveTemplate(
+                label="Complete a premium delivery to DESTINATION with an S Rank",
+                data={
+                    "DESTINATION": (self.delivery_targets, 1),
+                },
+                is_time_consuming=False,
+                is_difficult=False,
+                weight=5,
+            ),
+            GameObjectiveTemplate(
+                label="Complete a TYPE with an S Rank",
+                data={
+                    "TYPE": (self.order_types, 1),
+                },
+                is_time_consuming=False,
+                is_difficult=False,
+                weight=5,
+            ),
+            GameObjectiveTemplate(
+                label="Complete a premium TYPE with an S Rank",
+                data={
+                    "TYPE": (self.order_types, 1),
+                },
+                is_time_consuming=False,
+                is_difficult=True,
+                weight=5,
+            ),
+            GameObjectiveTemplate(
+                label="Complete a delivery for another player",
+                data={
+                },
+                is_time_consuming=False,
+                is_difficult=False,
+                weight=7,
+            ),            
+            GameObjectiveTemplate(
                 label="Replay the Nightmare NIGHTMARE",
                 data={
                     "NIGHTMARE": (self.war_nightmares, 1),
@@ -76,7 +147,16 @@ class DeathStrandingGame(Game):
                 is_time_consuming=False,
                 is_difficult=True,
                 weight=4,
-            ),                                    
+            ),                
+            GameObjectiveTemplate(
+                label="Beat a CATCHER catcher encounter",
+                data={
+                    "CATCHER": (self.catchers, 1),
+                },
+                is_time_consuming=False,
+                is_difficult=True,
+                weight=4,
+            ),                         
             GameObjectiveTemplate(
                 label="Build or repair a Highway section", 
                 data={
@@ -135,6 +215,19 @@ class DeathStrandingGame(Game):
         ]
 
     @staticmethod
+    def order_types() -> List[str]:
+        return [
+            "Timed Order", "Heavy Order", "Recovery Order", "Sensitive Order"
+        ]
+
+    @staticmethod
+    def catchers() -> List[str]:
+        return [
+            "Squid", "Lion", "Two Lions"
+        ]
+
+
+    @staticmethod
     def constructions() -> List[str]:
         return [
             "Postbox", "Generator", "Watchtower", "Timefall Shelter", "Zip-line", "Bridge", "Safehouse"
@@ -145,7 +238,6 @@ class DeathStrandingGame(Game):
         return [
             "World War 1", "World War 2", "Vietname War"
         ]
-
 
     @staticmethod
     def bt_nightmares() -> List[str]:

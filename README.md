@@ -35,9 +35,12 @@ Enable the Xtreme Legends option only if you have access to the expansion. Compl
     - Obtain UNIQUE (base game or Xtreme Legends)
 
 ### Death Stranding
-__Version:__ 1.0
+__Version:__ 1.1
 
 __Download:__ [LINK](https://github.com/mrsummer360/Keymasters_Keep_Games/blob/main/deathstranding.py)
+
+__Update History:__
+1.1: Added premium and S-rank deliveries, standard order types, shared-content deliveries, and catcher encounters.
 
 __Description:__
 Death Stranding is an open-world action game about reconnecting isolated settlements and facilities across a fractured United States by completing deliveries and building shared infrastructure. Players balance cargo, terrain, weather, and enemy encounters while restoring the Chiral Network and developing useful structures throughout the world.
@@ -48,6 +51,12 @@ The implementation generates objectives focused on deliveries, structures, Highw
 #### Objectives
 1. Deliveries
    - Complete a delivery to DESTINATION
+   - Complete a premium delivery to DESTINATION
+   - Complete a TYPE (Timed, Heavy, Recovery, or Sensitive)
+   - Complete a premium TYPE
+   - Complete a standard or premium delivery to DESTINATION with an S Rank
+   - Complete a standard or premium TYPE with an S Rank
+   - Complete a delivery for another player
 2. Construction
    - Build CONSTRUCTION
    - Build and fully upgrade CONSTRUCTION
@@ -55,6 +64,8 @@ The implementation generates objectives focused on deliveries, structures, Highw
 3. Nightmares
    - Replay the Nightmare NIGHTMARE
    - Replay the NIGHTMARE (Director’s Cut)
+4. Combat
+   - Beat a CATCHER catcher encounter
 
 ### No Man's Sky
 __Version:__ 1.0  
@@ -172,6 +183,12 @@ Cook RECIPE
 Cook anything or set API key and try again (is generated when invalid or no API key is set)
 
 RECIPE is split into recipe name and a link to the recipe itself.
+
+#### Configuration
+- Spoonacular API Key
+- Included and excluded tags
+- Number of recipes to fetch
+- Ignore-cache option for forcing fresh API requests
 
 
 ### Two Point Campus
@@ -325,7 +342,7 @@ This implementation selects songs and setlists from a built-in configurable list
 3. Show
    - Play a show with NUMSONGS songs
 
-#### Configuration Highlights
+#### Configuration
 - Songs to include
 - Setlists to include
 - Songlist file
@@ -344,7 +361,7 @@ __Description:__
 YouTube is a video-sharing platform that provides access to a massive catalog of user-generated and professionally produced content across music, gaming, documentaries, tutorials, news, and much more. The Keymaster's Keep implementation uses the YouTube Data API to generate objectives that direct the player to watch a random, duration-filtered video based on a configurable set of search terms.
 
 __KMK Implementation:__
-This implementation uses a YouTube Data API key to discover videos via keyword search, then filters them by duration range, channel name, and batch configuration. Keyword generation supports multiple sources: Custom, Recommended, Trending, and combinations of those sources. The implementation also includes per-batch keyword pool sampling, batching logic, and caching of generated video results to avoid repeated API calls when the same configuration is reused.
+This implementation uses a YouTube Data API key to discover videos via keyword search, then filters them by duration range, channel name, and batch configuration. Keyword generation supports multiple sources: Custom, Recommended, Trending, Dictionary, and combinations of those sources. The implementation also includes per-batch keyword pool sampling, batching logic, optional region and language preferences, and caching of generated video results to avoid repeated API calls when the same configuration is reused.
 
 #### Objectives
 1. Watch VIDEO
@@ -353,10 +370,13 @@ This implementation uses a YouTube Data API key to discover videos via keyword s
 
 #### Configuration Highlights
 - YouTube API Key
-- Keyword Mode (Custom, Recommended, Trending, or a combination)
+- Keyword Mode (Custom, Recommended, Trending, Dictionary, or a combination)
 - Custom Keywords
+- Absolute path to a one-keyword-per-line Dictionary file
 - Keyword Pool Size Per Batch
 - Number of Batches
 - Batch Size
 - Minimum and Maximum Video Length
 - Optional Channel Name filter
+- Optional Region Code(s) for Trends and YouTube requests
+- Optional Language Code(s) for Trends and YouTube requests
